@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Flag Quiz</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Start Screen -->
+        <div id="startScreen" class="screen active">
+            <div class="content">
+                <h1>🌍 World Flag Quiz</h1>
+                <p>Test your knowledge of world flags! Can you identify 20 flags correctly?</p>
+                <div class="features">
+                    <div class="feature">
+                        <span class="icon">🎯</span>
+                        <span>20 Random Flags</span>
+                    </div>
+                    <div class="feature">
+                        <span class="icon">⏱️</span>
+                        <span>Timed Challenge</span>
+                    </div>
+                    <div class="feature">
+                        <span class="icon">🏆</span>
+                        <span>Track Your Score</span>
+                    </div>
+                </div>
+                <button id="startBtn" class="btn btn-primary">Start Quiz</button>
+            </div>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quizScreen" class="screen">
+            <div class="quiz-header">
+                <div class="progress">
+                    <span id="questionNumber">Question 1 of 20</span>
+                    <div class="progress-bar">
+                        <div id="progressFill" class="progress-fill"></div>
+                    </div>
+                </div>
+                <div class="timer">
+                    <span class="timer-icon">⏱️</span>
+                    <span id="timer">00:00</span>
+                </div>
+            </div>
+
+            <div class="quiz-content">
+                <div class="flag-container">
+                    <img id="flagImage" src="" alt="Country Flag" class="flag-image">
+                </div>
+                
+                <div class="question">
+                    <h2>Which country does this flag belong to?</h2>
+                </div>
+
+                <div class="answers">
+                    <button class="answer-btn" data-index="0"></button>
+                    <button class="answer-btn" data-index="1"></button>
+                    <button class="answer-btn" data-index="2"></button>
+                    <button class="answer-btn" data-index="3"></button>
+                </div>
+            </div>
+        </div>
+
+        <!-- End Screen -->
+        <div id="endScreen" class="screen">
+            <div class="content">
+                <h1>🎉 Quiz Complete!</h1>
+                
+                <div class="results">
+                    <div class="result-card">
+                        <div class="result-icon">🏆</div>
+                        <div class="result-info">
+                            <h3>Final Score</h3>
+                            <p id="finalScore">0/20</p>
+                        </div>
+                    </div>
+                    
+                    <div class="result-card">
+                        <div class="result-icon">⏱️</div>
+                        <div class="result-info">
+                            <h3>Time Taken</h3>
+                            <p id="finalTime">00:00</p>
+                        </div>
+                    </div>
+                    
+                    <div class="result-card">
+                        <div class="result-icon">📊</div>
+                        <div class="result-info">
+                            <h3>Accuracy</h3>
+                            <p id="accuracy">0%</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="performance-message">
+                    <p id="performanceMessage">Great job!</p>
+                </div>
+
+                <button id="playAgainBtn" class="btn btn-primary">Play Again</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
